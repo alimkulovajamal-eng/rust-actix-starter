@@ -1,2 +1,9 @@
-# rust-actix-starter
-Rust Actix-web starter with REST API
+# Rust Actix Starter Template
+
+A modern Rust starter with Actix-web.
+
+## Getting Started
+
+```bash
+cargo run
+```
